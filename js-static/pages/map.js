@@ -227,7 +227,7 @@ function populateMapGallery(gallery) {
 
         // Add error handling for broken images
         img.onerror = function() {
-            this.src = 'https://raw.githubusercontent.com/HEATLabs/HEAT-Labs-Images/refs/heads/main/placeholder/imagecomingsoon.webp';
+            this.src = 'https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp';
             this.alt = 'Image not available';
         };
 

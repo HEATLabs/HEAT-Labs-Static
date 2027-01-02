@@ -428,7 +428,7 @@ document.addEventListener('DOMContentLoaded', function() {
             </button>`;
 
         // Determine the best image source with fallback chain: card -> image -> placeholder
-        const placeholderImage = 'https://raw.githubusercontent.com/HEATLabs/HEAT-Labs-Images/refs/heads/main/placeholder/imagefailedtoload.webp';
+        const placeholderImage = 'https://cdn5.heatlabs.net/placeholder/imagefailedtoload.webp';
         const primaryImage = tank.card || tank.image || placeholderImage;
 
         // Store fallback sources on the element for the onerror handler
